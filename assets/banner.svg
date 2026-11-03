@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Lab AI Semester 5 — Deep Learning and Speech Recognition">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="220" rx="16" fill="url(#bg)"/>
+
+  <!-- neural net (left) -->
+  <g stroke="#334155" stroke-width="1.5">
+    <line x1="60" y1="70" x2="120" y2="55"/><line x1="60" y1="70" x2="120" y2="110"/><line x1="60" y1="70" x2="120" y2="165"/>
+    <line x1="60" y1="150" x2="120" y2="55"/><line x1="60" y1="150" x2="120" y2="110"/><line x1="60" y1="150" x2="120" y2="165"/>
+    <line x1="120" y1="55" x2="180" y2="110"/><line x1="120" y1="110" x2="180" y2="110"/><line x1="120" y1="165" x2="180" y2="110"/>
+  </g>
+  <g fill="#38bdf8">
+    <circle cx="60" cy="70" r="8"/><circle cx="60" cy="150" r="8"/>
+    <circle cx="120" cy="55" r="8"/><circle cx="120" cy="110" r="8"/><circle cx="120" cy="165" r="8"/>
+    <circle cx="180" cy="110" r="9" fill="#a78bfa"/>
+  </g>
+
+  <!-- title -->
+  <text x="450" y="98" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#f8fafc">Lab AI Semester 5</text>
+  <rect x="330" y="114" width="240" height="4" rx="2" fill="url(#accent)"/>
+  <text x="450" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#94a3b8">Deep Learning · Speech Recognition</text>
+  <text x="450" y="176" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#64748b">BINUS University</text>
+
+  <!-- waveform (right) -->
+  <polyline fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+    points="700,110 715,110 725,85 735,140 745,60 755,160 765,90 775,130 785,100 795,118 805,110 840,110"/>
+</svg>

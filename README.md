@@ -1,3 +1,14 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Lab AI Semester 5" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/TensorFlow-Keras-FF6F00?logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/PyTorch-torchaudio-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
+</p>
+
 # Lab AI Semester 5
 
 Kumpulan notebook praktikum Lab AI semester 5 di BINUS.
