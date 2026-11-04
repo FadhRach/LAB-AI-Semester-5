@@ -1,3 +1,11 @@
-.DS_store
+# macOS
+.DS_Store
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Dataset besar (tidak di-track)
 LAB-DeepLearning/dataset/dataset_sesi3
 LAB-DeepLearning/dataset/Deep Learning Sesi 3/
