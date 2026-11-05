@@ -13,6 +13,32 @@
 
 Kumpulan notebook praktikum Lab AI semester 5 di BINUS.
 
+## Struktur Project
+
+```text
+Lab AI Semester 5/
+├── assets/
+│   └── banner.svg
+├── LAB-DeepLearning/
+│   ├── labdlpt1.ipynb … labdlpt6.ipynb   # notebook per sesi
+│   ├── dataset/
+│   │   ├── churn.csv
+│   │   ├── weatherHistory.csv
+│   │   └── Deep Learning Sesi 1-4/        # slide & materi
+│   └── latihanquizpt1/
+│       ├── quiz*.ipynb                     # latihan quiz DL
+│       └── dataset/                        # Broccoli, Carrot, Cucumber, Tomato (500 img/kelas)
+├── LAB-SpeechRecognition/
+│   ├── labsrpt1.ipynb … labsrpt5.ipynb   # notebook per sesi
+│   ├── latihanquiz.ipynb
+│   ├── dataset/                            # sampel .wav
+│   └── latihanquizpt1/
+│       ├── quiz*.ipynb, latihan1.ipynb     # latihan quiz augmentasi
+│       ├── *.wav                           # output augmentasi
+│       └── example_code/
+└── README.md
+```
+
 ## Isi
 
 ### LAB-DeepLearning
@@ -33,7 +59,10 @@ Kumpulan notebook praktikum Lab AI semester 5 di BINUS.
 | `labsrpt2.ipynb`, `labsrpt2ASR.ipynb` | Load & olah audio (librosa, pydub, torchaudio) |
 | `labsrpt3&4.ipynb` | FFT, windowing, analisis spektrum (SciPy) |
 | `labsrpt5.ipynb` | Torchaudio |
+| `latihanquiz.ipynb` | Latihan quiz speech recognition |
 | `latihanquizpt1/` | Latihan quiz: augmentasi audio (gain, fade in, pitch, speed, repeat) + contoh kode |
+| `latihanquizpt1/example_code/` | Contoh kode dari asisten (`prac1`, `prac2`, `augmentation`, `full_augmentation`, `latihan_quiz`) |
+| `dataset/` | Sampel audio `.wav` |
 
 ## Library
 Python, Jupyter, TensorFlow/Keras, scikit-learn, pandas, NumPy, Matplotlib, librosa, pydub, torchaudio, SciPy.
