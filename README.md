@@ -66,3 +66,14 @@ Lab AI Semester 5/
 
 ## Library
 Python, Jupyter, TensorFlow/Keras, scikit-learn, pandas, NumPy, Matplotlib, librosa, pydub, torchaudio, SciPy.
+
+## Setup
+
+```bash
+conda create -n ai-core python=3.11
+conda activate ai-core
+pip install -r requirements.txt
+jupyter notebook
+```
+
+> `pydub` butuh **ffmpeg** untuk file selain `.wav` (`brew install ffmpeg` di macOS).
