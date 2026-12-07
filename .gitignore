@@ -17,3 +17,4 @@ LAB-DeepLearning/dataset/*.zip
 LAB-SpeechRecognition/dataset/mini_speech_commands/
 LAB-SpeechRecognition/dataset/*.zip
 LAB-SpeechRecognition/saved_model/
+__MACOSX/
