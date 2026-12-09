@@ -10,3 +10,6 @@ torchaudio
 librosa
 soundfile
 pydub
+transformers
+gTTS
+seaborn
