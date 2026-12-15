@@ -13,8 +13,10 @@ LAB-DeepLearning/dataset/Deep Learning Sesi 3/
 # Dataset besar sesi 7-10 (auto-download / simpan lokal)
 LAB-DeepLearning/dataset/sign_mnist/
 LAB-DeepLearning/dataset/horses/
+LAB-DeepLearning/latihanquizpt2/dataset/
 LAB-DeepLearning/dataset/*.zip
 LAB-SpeechRecognition/dataset/mini_speech_commands/
 LAB-SpeechRecognition/dataset/*.zip
 LAB-SpeechRecognition/saved_model/
+
 __MACOSX/
